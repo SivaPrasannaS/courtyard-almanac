@@ -1,0 +1,43 @@
+:root {
+  --ink: #243126;
+  --moss: #50634a;
+  --fern: #78906d;
+  --paper: #f6f0de;
+  --linen: #e3d6b8;
+  --clay: #b7683f;
+  --sun: #d3a34d;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Bookman Old Style', 'Garamond', serif;
+  color: var(--ink);
+  background:
+    linear-gradient(90deg, rgba(80, 99, 74, 0.08) 0, rgba(80, 99, 74, 0.08) 1px, transparent 1px, transparent 42px),
+    linear-gradient(180deg, #efe7d1 0%, #e6dcc1 100%);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+li,
+dl,
+dd,
+dt {
+  margin: 0;
+}
